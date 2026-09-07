@@ -7,6 +7,7 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
+    "pret": "npx prettier . --check . --write",
     "serve:ssr:angularinit": "node dist/angularinit/server/server.mjs"
   },
   "private": true,
