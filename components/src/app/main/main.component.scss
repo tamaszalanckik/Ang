@@ -1,0 +1,15 @@
+main{
+    p{
+        color:red;
+    }
+    
+    ul{
+        color: khaki;
+
+        li{
+            &:hover{
+                text-decoration: underline;
+            }
+        }
+    }
+}
