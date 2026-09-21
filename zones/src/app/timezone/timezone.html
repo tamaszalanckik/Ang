@@ -1,0 +1,6 @@
+<div>
+    <h2>Jelenlegi időzóna: {{ zone }}</h2>
+    <p>{{ time }}</p>
+    <button (click)="refresh()">Frissítés</button>
+    <button [disabled]="isDisabled" (click)="makethisfamous()">Jelenleginek Jelöl</button>
+</div>

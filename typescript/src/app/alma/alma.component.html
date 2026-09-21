@@ -1,1 +1,7 @@
-<p>alma works!</p>
+<p>alma {{title}} works!</p>
+
+<img src="" [alt]="sign" (click)="modify()" [title]="subtitle">
+
+<input type="text" [(ngModel)]="sign">
+
+<input type="button" value="OK" (click)="onClickTitle()">

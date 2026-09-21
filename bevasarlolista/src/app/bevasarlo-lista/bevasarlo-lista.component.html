@@ -1,0 +1,9 @@
+<h1>Bevasarlolista</h1>
+
+@for (item of tetelek; track $index){   
+    {{ $index }}. <app-tetel [nev]="item.nev" [cel]="item.cel" [darab]="item.darab" (kesz)="kesz($event)" />
+
+    @if (item.cel == item.darab){
+        Kész
+    }
+}
