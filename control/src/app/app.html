@@ -1,0 +1,5 @@
+<p>Összes lámpa fel: {{ count }}</p>
+
+@for(item of things; track $index){
+  <app-smartlamp [name]="item.name" [brightness]="item.brightness" (socket)="change($event)"/>
+}

@@ -1,0 +1,22 @@
+<p>{{ name }}</p>
+<button (click)="turning()">
+    @if(turn){
+        Kikapcsolás
+    }
+    @else{
+        Bekapcsolás
+    }
+</button>
+<section>
+    @if(turn){
+        <p>Fényerő {{ brightness }}</p>
+        <input type="range" [(ngModel)]="brightness">
+    }
+    @else{
+        <p>vaksi</p>
+    }
+
+    @if(brightness >= 90){
+        <p>Figyelem maximális fogyasztás</p>
+    }
+</section>
