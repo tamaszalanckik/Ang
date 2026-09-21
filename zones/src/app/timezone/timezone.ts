@@ -10,13 +10,19 @@ export class Timezone {
   @Input() zone!:string;
   @Input() flag!:boolean;
 
-  @Output() socket = new EventEmitter<{"zone": string}>();
+  @Output() zoneing = new EventEmitter<{"zone": string}>();
 
   time!: string;
   isDisabled: boolean = false;
 
   constructor(){
-    this.refresh();    
+    this.refresh();
+  }
+  
+  ngOnInit(){
+    if(this.zone && this.zone.includes("Europe/Budapest")){
+      this.isDisabled = true;
+    }
   }
 
   refresh(){
@@ -24,8 +30,7 @@ export class Timezone {
   }
 
   makethisfamous(){
-    this.isDisabled = true;
-    this.socket.emit({
+    this.zoneing.emit({
       "zone": this.zone
     });
   }
