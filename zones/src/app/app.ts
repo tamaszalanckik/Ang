@@ -8,7 +8,10 @@ import { Timezone } from './timezone/timezone';
   styleUrl: './app.scss'
 })
 export class App {
+  currentZone!: string;
+
   change(type: {"zone": string}){
-    
+    this.currentZone = type.zone;
+    console.log(this.currentZone);
   }
 }
