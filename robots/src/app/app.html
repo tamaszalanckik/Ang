@@ -1,0 +1,6 @@
+<input type="button" [value]="buttonTitle()" (click)="Switch(!switch)">
+
+@if(switch){
+    <input type="button" value="Feeding" (click)="feed()">
+    <app-robot [feedCount]="feedCount"/>
+}

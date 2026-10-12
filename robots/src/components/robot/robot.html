@@ -1,0 +1,7 @@
+<div [class]="bgColor()" [style]="{'padding': '10px'}">
+    <p>{{name | uppercase}}</p>
+    <p>{{birth | date}}</p>
+    <p>{{price | currency : "CAD"}}</p>
+    <p>{{energyLevel | number: '1.0-2'}}</p>
+    <div [ngStyle]="{'width': energyLevel + '%'}" class="energy"></div>
+</div>

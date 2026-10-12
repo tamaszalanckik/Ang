@@ -1,3 +1,4 @@
+<p>{{currentClass}}</p>
 @for(item of students; track $index){
     <app-student [name]="item.name" [grades]="item.grades" [missing]="item.missing" (writeGrade)="gradeAdd($event)" (missHasChanged)="missing($event)"/>
 }

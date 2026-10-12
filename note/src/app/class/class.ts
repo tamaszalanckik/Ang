@@ -8,7 +8,7 @@ import { Student } from './student/student';
   styleUrl: './class.scss',
 })
 export class Class {
-  @Input() currentclass!: string;
+  @Input() currentClass!: string;
   @Input() classTeacherName!: string;
   @Input() students!: Students[];
 

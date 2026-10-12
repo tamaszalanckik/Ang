@@ -18,9 +18,12 @@ export class Student {
   averageGrade!: number;
 
   newGrade!: number;
+  backgroundColor: string = "grey";
 
   ngOnInit(): void {
     this.averageGrade = this.getAverage();
+
+    this.backgroundColor = this.missing ? "grey" : "white";
   }
 
   getAverage(): number{
@@ -46,5 +49,7 @@ export class Student {
   changeMiss(){
     this.missing = !this.missing;
     this.missHasChanged.emit({ name: this.name, missing: this.missing });
+
+    this.backgroundColor = this.missing ? "grey" : "white";
   }
 }
