@@ -1,0 +1,16 @@
+:host{
+    color: gray;
+}
+
+p{
+    padding: 20px;
+    border: 1px dashed lightgray;
+    width: fit-content;
+    border-radius: 10px;
+}
+
+.retteges{
+    color: rgb(255, 68, 0);
+    border: 1px dashed rgb(255, 68, 0);
+    box-shadow: inset 0px 0px 50px rgb(255, 68, 0);
+}
