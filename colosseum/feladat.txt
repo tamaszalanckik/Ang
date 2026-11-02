@@ -1,0 +1,9 @@
+1. kétszer ugyan azt nem lehet kiválasztani
+2. lifecycle hook-ok
+3. változás esetén részletezzük a hp változást!
+4. kell egy gomb, amire új gladiátort tudunk generálni
+5. a laktanyában, másodpercenként 1 hp gyógyul
+6. destroy-ba legyen biztosítva, hogy ne legyen 
+memória szivárgás
+7. A legtöbbet győzött gladiátor háttérszíne 
+sárga legyen

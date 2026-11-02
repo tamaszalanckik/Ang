@@ -1,0 +1,14 @@
+<div>
+    <p>Arena Flavia</p>
+    <p>Missio Aut Mors? - Ceaser ítélete várnak</p>
+
+    <app-card [gladiator]="gl1" [gladiatorHealth]="gl1Health" [inArena]="true" />
+    <app-card [gladiator]="gl2" [gladiatorHealth]="gl2Health" [inArena]="true" />
+
+    @if(gl1Health == 0 || gl2Health == 0){
+        <div>
+            <p>Kill?</p>
+            <input type="checkbox" [(ngModel)]="input">
+        </div>
+    }
+</div>

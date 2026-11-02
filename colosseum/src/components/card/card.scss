@@ -1,0 +1,53 @@
+:host{
+    display: inline-block;
+    width: 20%;
+    box-shadow: black 10px 10px 10px;
+    margin: 20px;
+    margin-top: 0;
+
+    &:hover{
+        transform: scale(1.2);
+        cursor: pointer;
+    }
+
+    p{
+        text-align: center;
+    }
+}
+
+.red{
+    background-color: red;
+}
+
+.yellow{
+    background-color: yellow;
+}
+
+.normal{
+    background-color: white;
+}
+
+.anim{
+    background: linear-gradient(226deg, #13d7a5, #d35921);
+    background-size: 400% 400%;
+
+    -webkit-animation: AnimationName 37s ease infinite;
+    -moz-animation: AnimationName 37s ease infinite;
+    animation: AnimationName 37s ease infinite;
+}
+
+@-webkit-keyframes AnimationName {
+    0%{background-position:24% 0%}
+    50%{background-position:77% 100%}
+    100%{background-position:24% 0%}
+}
+@-moz-keyframes AnimationName {
+    0%{background-position:24% 0%}
+    50%{background-position:77% 100%}
+    100%{background-position:24% 0%}
+}
+@keyframes AnimationName {
+    0%{background-position:24% 0%}
+    50%{background-position:77% 100%}
+    100%{background-position:24% 0%}
+}

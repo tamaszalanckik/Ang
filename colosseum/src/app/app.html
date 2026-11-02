@@ -1,0 +1,15 @@
+<p>A colosseum viadala</p>
+
+@for(item of gladiators; track $index){
+  <app-card [gladiator]="item" [inArena]="false" [maxMatch]="getMax()" (emiterCard)="fnc($event)" />
+}
+
+@if(currentGlads.length > 1){
+  <app-arena [gl1]="currentGlads[0]" [gl2]="currentGlads[1]" (emiterArena)="fnc2($event)"/>
+}
+
+<div>
+  <p>Give me name!</p>
+  <input type="text" [(ngModel)]="input" name="name">
+  <input type="button" value="CREATE NEW GLADIATOR" (click)="genNewGlad()">
+</div>
