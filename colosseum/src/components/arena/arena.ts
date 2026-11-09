@@ -1,4 +1,4 @@
-import { ChangeDetectorRef, Component, EventEmitter, Input, Output } from '@angular/core';
+import { ChangeDetectorRef, Component, EventEmitter, Input, Output, OnInit, OnDestroy, inject } from '@angular/core';
 import { Gladiator } from '../../app/app';
 import { Card } from '../card/card';
 import { FormsModule } from '@angular/forms';
@@ -9,7 +9,7 @@ import { FormsModule } from '@angular/forms';
   styleUrl: './arena.scss',
   templateUrl: './arena.html',
 })
-export class Arena {
+export class Arena implements OnInit, OnDestroy {
   @Input() gl1!: Gladiator;
   @Input() gl2!: Gladiator;
   @Input() isCeaser: { ID: number, die: boolean } | null = null;
@@ -23,7 +23,7 @@ export class Arena {
 
   public input!: boolean;
 
-  constructor(private ref: ChangeDetectorRef){}
+  private readonly ref = inject(ChangeDetectorRef);
 
   ngOnInit(): void{
     if(this.isCeaser){
@@ -79,7 +79,7 @@ export class Arena {
   }
 }
 
-export type Balance = {
+export interface Balance {
   winner: Gladiator | null;
   loser: Gladiator | null;
   live: boolean;

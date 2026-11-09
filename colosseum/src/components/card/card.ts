@@ -1,4 +1,4 @@
-import { ChangeDetectorRef, Component, EventEmitter, Input, Output } from '@angular/core';
+import { ChangeDetectorRef, Component, EventEmitter, Input, Output, OnInit, OnDestroy, inject } from '@angular/core';
 import { Gladiator } from '../../app/app';
 
 @Component({
@@ -7,7 +7,7 @@ import { Gladiator } from '../../app/app';
   styleUrl: './card.scss',
   templateUrl: './card.html',
 })
-export class Card {
+export class Card implements OnInit, OnDestroy {
   @Input() gladiator!: Gladiator;
   @Input() gladiatorHealth!: number;
   @Input() inArena!: boolean;
@@ -17,7 +17,7 @@ export class Card {
 
   public interval!: ReturnType<typeof setInterval>;
 
-  constructor(private ref: ChangeDetectorRef){}
+  private readonly ref = inject(ChangeDetectorRef);
 
   ngOnInit(): void{
     this.gladiatorHealth = this.gladiator.healthPoint;
@@ -50,6 +50,10 @@ export class Card {
     if(this.gladiator.match == this.maxMatch && this.gladiator.match != 0 && !this.inArena) return "yellow"
 
     return "normal"
+  }
+
+  asd(event: KeyboardEvent){
+    console.log(event);
   }
 
   ngOnDestroy(): void{

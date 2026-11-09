@@ -1,4 +1,4 @@
-<div (click)="change()" [class]="getClass()">
+<div (click)="change()" (keyup)="asd($event)" [class]="getClass()">
     <p>Gladiator - {{gladiator.ID}}</p>
     <p>{{gladiator.name}}</p>
     <div>

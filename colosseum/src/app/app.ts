@@ -1,8 +1,7 @@
-import { ChangeDetectorRef, Component, signal } from '@angular/core';
+import { ChangeDetectorRef, Component, inject, signal } from '@angular/core';
 import { Card } from '../components/card/card';
 import { Arena, Balance } from '../components/arena/arena';
 import { FormsModule } from '@angular/forms';
-import { NumberSymbol } from '@angular/common';
 
 @Component({
   imports: [Card, Arena, FormsModule],
@@ -13,7 +12,7 @@ import { NumberSymbol } from '@angular/common';
 export class App {
   protected readonly title = signal('colosseum');
 
-  constructor(private ref: ChangeDetectorRef){}
+  private readonly ref = inject(ChangeDetectorRef);
 
   public gladiators: Gladiator[] = [
     {
@@ -47,7 +46,7 @@ export class App {
   ];
 
   public currentGlads: Gladiator[] = [];
-  public count: number = 0;
+  public count = 0;
   public input!: string;
 
   public fnc(obj: {glad: Gladiator}){
@@ -119,7 +118,7 @@ export class App {
   }
 }
 
-export type Gladiator = {
+export interface Gladiator {
   ID: number;
   name: string;
   healthPoint: number;
