@@ -1,0 +1,10 @@
+<div>
+    @for(tract of tractos(); track $index){
+        <div>id: {{ tract.id }}</div>
+        <div>ID: {{ tract.identifier }}</div>
+        <div>model: {{ tract.vin }}</div>
+        <div>date: {{ tract.purchase_date }}</div>
+        <button (click)="delete(tract.id)">Törlés</button>
+        <br>
+    }
+</div>
