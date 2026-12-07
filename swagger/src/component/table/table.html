@@ -1,0 +1,23 @@
+<table>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>2</td>
+      <td>3</td>
+      <td>4</td>
+      <td>törl</td>
+    </tr>
+  </tbody>
+
+  @for(b of bizonyitvany(); track $index){
+    <tbody>
+      <tr>
+        <td>{{b.id}}</td>
+        <td>{{b.serial_number}}</td>
+        <td>{{b.identifier}}</td>
+        <td>{{b.issued_at}}</td>
+        <td><button type="button" (click)="delete()"></button></td>
+      </tr>
+    </tbody>
+  }
+</table>

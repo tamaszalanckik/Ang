@@ -1,0 +1,50 @@
+{
+  "hash": "25acb277",
+  "configHash": "fc7b1475",
+  "lockfileHash": "d130a712",
+  "browserHash": "2711a86f",
+  "optimized": {
+    "@angular/common/http": {
+      "src": "../../../../../../../node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "6288528a",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "fd636957",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "da92fdf8",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "242f80a3",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "_platform_location-chunk-CKag-wdq": {
+      "file": "_platform_location-chunk-CKag-wdq.js",
+      "isDynamicEntry": false
+    },
+    "common-A0IkWmAt": {
+      "file": "common-A0IkWmAt.js",
+      "isDynamicEntry": false
+    },
+    "core-RWFLeT57": {
+      "file": "core-RWFLeT57.js",
+      "isDynamicEntry": false
+    },
+    "http-DczyDMxh": {
+      "file": "http-DczyDMxh.js",
+      "isDynamicEntry": false
+    }
+  }
+}
